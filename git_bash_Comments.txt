@@ -1,0 +1,87 @@
+Move Directory
+cd /d/
+
+//directory list
+ls
+
+go to file:
+cd backup_folder
+
+hidden files:
+ls -a
+
+Change Directory:
+cd /c/
+
+Move directly to path location:
+cd "D:\Backup_Folder\Git\ce_set1_regression_admin_customer_opportunities"
+
+
+1. Push Changes to Remote Repository:
+
+git push origin <branch_name>
+
+Example:
+
+git push origin Anand
+
+2. Pull Changes from Remote Repository
+
+git pull origin <branch_name>
+
+Example:
+
+git pull origin master
+
+3. Change Branch Name
+
+git branch -m <new_branch_name>
+
+Example:
+
+git branch -m new-feature
+
+4. Create a New Branch
+
+git branch <new_branch_name>
+
+Example:
+
+git branch feature-xyz
+
+5. Switch to the New Branch
+
+git checkout <new_branch_name>
+
+Example:
+
+git checkout feature-xyz
+
+(or)
+
+git checkout -b <new_branch_name>
+
+Example:
+
+git checkout -b feature-xyz
+
+6. Push the New Branch to Remote
+
+git push -u origin <new_branch_name>
+
+Example:
+
+git push -u origin feature-xyz
+
+
+
+
+
+
+
+
+
+
+
+
+
